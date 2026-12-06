@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat - Home Services</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="container header-in">
+            <div class="logo">Sahulat<span>.</span></div>
+            <nav>
+                <a href="#" class="active">Home</a>
+                <a href="#providers">Providers</a>
+                <a href="#booking">Booking</a>
+                <a href="#my">My Bookings</a>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="Plumber, Tutor, Doctor, Lab Test...">
+                <button class="bs">Search</button>
+            </div>
+            <div class="header-btns">
+                <button class="btn-outline bs">Log in</button>
+                <button class="btn-green bs">Book Now</button>
+                <button class="menu-btn">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO + SEARCH ========== -->
+    <section class="hero">
+        <div class="container">
+            <h1>Ghaar ki haar zaroorat,<br><em>ek jagah!</em></h1>
+            <center>
+                <p> From Plumber to Doctor, From Bills to tutor verified providers, fixed price, on-time services, all
+                    time bookings, 4.2 average rating.</p>
+            </center>
+
+            <div class="hero-stats">
+                <div><b>100+</b><span>Verified Providers</span></div>
+                <div><b>50+</b><span>Services</span></div>
+                <div><b>1000+</b><span>Total Bookings</span></div>
+                <div><b>All Areas</b><span>Karachi</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 4 CATEGORIES ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <h2>Services Categories</h2>
+                </div>
+            </div>
+            <div class="cat-grid">
+                <a href="home.html">
+                    <div class="cat-card">
+                        <div class="icon">🏠</div>
+                        <h3>Home Services</h3>
+                        <p>Plumber, Electrician, AC, Cleaning</p><br><small>5+ Services • From Rs 500</small>
+                    </div>
+                </a>
+                <a href="health.html">
+                    <div class="cat-card">
+                        <div class="icon">🩺</div>
+                        <h3>Health</h3>
+                        <p>GP, Lab Test, Dental, Physio</p><br><small>3+ Services • From Rs 1,000</small>
+                    </div>
+                </a>
+                <a href="bills.html">
+                    <div class="cat-card">
+                        <div class="icon">🧾</div>
+                        <h3>Bills & Top-ups</h3>
+                        <p>Gas, Internet, Electricity Bill</p><br><small>4+ Services • From Rs 200</small>
+                    </div>
+                </a>
+                <a href="education.html">
+                    <div class="cat-card">
+                        <div class="icon">📚</div>
+                        <h3>Education</h3>
+                        <p>Quran Tutor, Math Tutor, Coding Tutor</p><br><small>3+ Services • From Rs 1,500</small>
+                    </div>
+                </a>
+            </div>
+    </section>
+
+    <!-- ========== BOOKING + MY BOOKINGS ========== -->
+    <section class="section" id="booking">
+        <div class="container">
+            <div class="two-col">
+                <div class="form-card"> -->
+                    <h3>📝 Booking Form</h3>
+                    <p class="sub">All fiels are required.</p>
+                    <form>
+                        <label> Your Name</label>
+                        <input type="text" placeholder="Ayesha Khan" required>
+                        <label>Phone Number </label>
+                        <input type="tel" placeholder="03xx-xxxxxxx" required pattern="[0-9]{11}"
+                            title="11 digit number">
+                        <div class="row2">
+                            <div><label>Area </label><select required>
+                                    <option value="">Select Area</option>
+                                    <option>Clifton</option>
+                                    <option>DHA</option>
+                                    <option>Gulshan-e-Iqbal</option>
+                                    <option>Korangi</option>
+                                    <option>Malir</option>
+                                    <option>Nazimabad</option>
+                                    <option>Surjani</option>
+                                </select></div>
+                            <div><label>Date </label><input type="date" required></div>
+                        </div>
+                        <label>Time Slot </label>
+                        <select required>
+                            <option value="">Select Time</option>
+                            <option>09:00 - 11:00 AM</option>
+                            <option>12:00 - 02:00 PM</option>
+                            <option>04:00 - 06:00 PM</option>
+                        </select>
+                        <label>Payment Method</label>
+                        <div class="pay-row"><span
+                                class="active">JazzCash</span><span>Easypaisa</span><span>Card</span><span>Raast</span><span>Cash
+                                on Service</span><span>Sahulat Wallet</span></div>
+                        <label>Notes</label>
+                        <textarea rows="2" placeholder="Any Important Instructions"></textarea>
+                        <button class="submit" type="submit">Confirm Booking </button>
+                    </form>
+                </div>
+
+                <div class="bookings-card" id="my">
+                    <h3>📋 My Bookings</h3>
+                    <div class="booking-item">
+                        <div><b> • Quran Tutor</b>
+                            <p>Nazimabad • 04 Jan 2025 • Rs 7,050 • App</p>
+                        </div><span class="status s-done">Completed</span>
+                    </div>
+                    <div class="booking-item">
+                        <div><b>• GP Consultation</b>
+                            <p>Saddar • 05 Mar 2027 • Rs 1,700 • AI Assistant</p>
+                        </div><span class="status s-pend">Pending</span>
+                    </div>
+                    <div class="booking-item">
+                        <div><b> • Gas Bill</b>
+                            <p>Malir • 17 Feb 2025 • Rs 3,260 • Web</p>
+                        </div><span class="status s-cancel">Cancelled</span>
+                    </div>
+                    <div class="booking-item">
+                        <div><b> • Maths Tutor</b>
+                            <p>Malir • 25 Feb 2027 • Rs 2,100 • Web</p>
+                        </div><span class="status s-con">Confirm</span>
+                    </div>
+                    <div class="info-box"><b>💰 Payments:</b> 5088 payments • JazzCash, Easypaisa, Card, Raast, Cash,
+                        Sahulat Wallet<br><b>⭐ Reviews:</b> 2274 reviews </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container foot">
+            <div>
+                <div class="logo foot-logo">Sahulat<span>.</span></div>
+                <p>All karachi services you found here. Verified providers, fixed price, on-time.</p>
+            </div>
+            <div>
+                <h4>Services</h4><a href="#">Home Services</a><a href="#">Health</a><a href="#">Bills</a><a
+                    href="#">Education</a>
+            </div>
+            <div>
+                <h4>Help</h4><a href="#">My Bookings</a><a href="#">Refund Policy</a><a href="#">Contact</a><a
+                    href="#">FAQ</a>
+            </div>
+        </div>
+        <div class="container foot-bottom">© 2026 Sahulat Hackathon</div>
+    </footer>
+
+</body>
+
+</html>
